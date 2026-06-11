@@ -1,0 +1,5 @@
+Projeto WebAR - Bola de Futebol
+Modelo 3D utilizado: bola.glb
+Link: https://sketchfab.com/3d-models/bola-de-futebol-exemplo   (substitua pelo link real do modelo)
+Autor: Nome do artista no Sketchfab
+Licença: Creative Commons (verifique qual foi indicada no modelo)
